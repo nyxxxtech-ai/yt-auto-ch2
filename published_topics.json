@@ -1,6 +1,5 @@
 {
   "topics": [
-    "How the pitcher plant (*Nepenthes rajah*) secretes a slippery viscoelastic fluid that turns the physics of insect footing against climbing prey.",
     "How the parasitic crustacean *Cymothoa exigua* enters fish through their gills, completely devours their tongues, and replaces the missing organ to live as a permanent, functional body part.",
     "Ophiocordyceps Parasitic Fungi: How fungal spores hijack ant motor neurons to build elevated death grips",
     "How the cone snail fires a microscopic insulin harpoon that crashes a victim's blood sugar to induce immediate, helpless hypoglycemic shock",
@@ -89,9 +88,10 @@
     "The Deep-Sea Barreleye Fish: The transparent dome head containing upward-rotating emerald tubular eyes",
     "The Deep-Sea Barreleye Fish: The transparent dome head containing upward-rotating emerald tubular eyes",
     "The Deep-Sea Barreleye Fish: The transparent dome head containing upward-rotating emerald tubular eyes",
-    "The Geography Cone Snail: The hyper-complex conotoxin cocktail that paralyzes human nervous systems in seconds"
+    "The Geography Cone Snail: The hyper-complex conotoxin cocktail that paralyzes human nervous systems in seconds",
+    "Ophiocordyceps Parasitic Fungi: How fungal spores hijack ant motor neurons to build elevated death grips"
   ],
-  "subcluster_idx": 3,
-  "fallback_idx": 6,
-  "call_count": 403
+  "subcluster_idx": 4,
+  "fallback_idx": 7,
+  "call_count": 404
 }
