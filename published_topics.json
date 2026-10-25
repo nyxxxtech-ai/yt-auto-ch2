@@ -1,6 +1,5 @@
 {
   "topics": [
-    "The Deep-Sea Barreleye Fish: The transparent dome head containing upward-rotating emerald tubular eyes",
     "The Geography Cone Snail: The hyper-complex conotoxin cocktail that paralyzes human nervous systems in seconds",
     "How the pitcher plant (*Nepenthes rajah*) secretes a slippery viscoelastic fluid that turns the physics of insect footing against climbing prey.",
     "How the parasitic crustacean *Cymothoa exigua* enters fish through their gills, completely devours their tongues, and replaces the missing organ to live as a permanent, functional body part.",
@@ -89,9 +88,10 @@
     "Tardigrade Cryptobiosis: How microscopic water bears survive radiation, boiling acid, and absolute zero",
     "The Bombardier Beetle: The dual-chamber chemical blast firing boiling toxic benzoquinones at predators",
     "The Deep-Sea Barreleye Fish: The transparent dome head containing upward-rotating emerald tubular eyes",
+    "The Deep-Sea Barreleye Fish: The transparent dome head containing upward-rotating emerald tubular eyes",
     "The Deep-Sea Barreleye Fish: The transparent dome head containing upward-rotating emerald tubular eyes"
   ],
-  "subcluster_idx": 1,
+  "subcluster_idx": 2,
   "fallback_idx": 5,
-  "call_count": 401
+  "call_count": 402
 }
