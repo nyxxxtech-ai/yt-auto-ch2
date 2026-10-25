@@ -1,6 +1,5 @@
 {
   "topics": [
-    "Tardigrade Cryptobiosis: How microscopic water bears survive radiation, boiling acid, and absolute zero",
     "The Bombardier Beetle: The dual-chamber chemical blast firing boiling toxic benzoquinones at predators",
     "How the microscopic parasitic trematode *Ribeiroia ondatrae* manipulates amphibian embryonic development to intentionally manufacture grotesque multi-legged frogs, ensuring they are easily caught by wading birds.",
     "How the deep-sea scalefoot gastropod reinforces its shell with an outer layer of magnetic iron sulfide grown straight from hydrothermal vent minerals.",
@@ -89,9 +88,10 @@
     "Vampyroteuthis infernalis: The oxygen-deprived abyss cephalopod that emits bioluminescent cloud mucus",
     "The Immortal Jellyfish Turritopsis dohrnii: The marine organism that reverses its life cycle to live forever",
     "The Immortal Jellyfish Turritopsis dohrnii: The marine organism that reverses its life cycle to live forever",
-    "The Mantis Shrimp: The club strike accelerating faster than a 22-caliber bullet to boil water into plasma"
+    "The Mantis Shrimp: The club strike accelerating faster than a 22-caliber bullet to boil water into plasma",
+    "Tardigrade Cryptobiosis: How microscopic water bears survive radiation, boiling acid, and absolute zero"
   ],
-  "subcluster_idx": 2,
-  "fallback_idx": 1,
-  "call_count": 397
+  "subcluster_idx": 3,
+  "fallback_idx": 2,
+  "call_count": 398
 }
