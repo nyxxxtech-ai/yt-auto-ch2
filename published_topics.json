@@ -1,6 +1,5 @@
 {
   "topics": [
-    "How the parasitic protozoan *Eimeria tenella* uses precision molecular triggers to puncture chicken intestinal walls, executing a scorched-earth replication cycle that stuns veterinary science.",
     "How the abyssal rattail fish Macrouridae alters its cellular membranes with strange fats to keep its brain from seizing up in water cold enough to freeze blood.",
     "The *Phoracantha* longhorn beetle's biochemical defense: A sophisticated, pressurized chemical weapon that sprays a concentrated, volatile solvent capable of dissolving insect exoskeletons on contact.",
     "How the Antarctic marine nematode *Panagrolaimus detritophagus* survives over 46,000 years locked in frozen permafrost before waking up with a fully intact metabolism.",
@@ -89,9 +88,10 @@
     "Ophiocordyceps Parasitic Fungi: How fungal spores hijack ant motor neurons to build elevated death grips",
     "The Chironex Box Jellyfish: The microscopic nematocyst harpoons injecting cardiotoxic venom in 700 nanoseconds",
     "The Chironex Box Jellyfish: The microscopic nematocyst harpoons injecting cardiotoxic venom in 700 nanoseconds",
-    "The Chironex Box Jellyfish: The microscopic nematocyst harpoons injecting cardiotoxic venom in 700 nanoseconds"
+    "The Chironex Box Jellyfish: The microscopic nematocyst harpoons injecting cardiotoxic venom in 700 nanoseconds",
+    "The Archerfish Optical Physics: How this fish computes water refraction to shoot down airborne insects"
   ],
-  "subcluster_idx": 4,
-  "fallback_idx": 10,
-  "call_count": 409
+  "subcluster_idx": 0,
+  "fallback_idx": 17,
+  "call_count": 410
 }
