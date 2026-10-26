@@ -1,6 +1,5 @@
 {
   "topics": [
-    "The Chironex Box Jellyfish: The microscopic nematocyst harpoons injecting cardiotoxic venom in 700 nanoseconds",
     "How the parasitic protozoan *Eimeria tenella* uses precision molecular triggers to puncture chicken intestinal walls, executing a scorched-earth replication cycle that stuns veterinary science.",
     "How the abyssal rattail fish Macrouridae alters its cellular membranes with strange fats to keep its brain from seizing up in water cold enough to freeze blood.",
     "The *Phoracantha* longhorn beetle's biochemical defense: A sophisticated, pressurized chemical weapon that sprays a concentrated, volatile solvent capable of dissolving insect exoskeletons on contact.",
@@ -89,9 +88,10 @@
     "Ophiocordyceps Parasitic Fungi: How fungal spores hijack ant motor neurons to build elevated death grips",
     "Ophiocordyceps Parasitic Fungi: How fungal spores hijack ant motor neurons to build elevated death grips",
     "The Chironex Box Jellyfish: The microscopic nematocyst harpoons injecting cardiotoxic venom in 700 nanoseconds",
+    "The Chironex Box Jellyfish: The microscopic nematocyst harpoons injecting cardiotoxic venom in 700 nanoseconds",
     "The Chironex Box Jellyfish: The microscopic nematocyst harpoons injecting cardiotoxic venom in 700 nanoseconds"
   ],
-  "subcluster_idx": 3,
+  "subcluster_idx": 4,
   "fallback_idx": 10,
-  "call_count": 408
+  "call_count": 409
 }
