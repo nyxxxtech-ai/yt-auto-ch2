@@ -1,6 +1,5 @@
 {
   "topics": [
-    "How the rough-skinned newt (*Taricha granulosa*) produces enough tetrodotoxin in its skin to instantly kill dozens of adult humans without even biting them.",
     "How the Antarctic psychrophilic bacterium Psychromonas ingrahamii maintains fluid cellular membranes and actively divides in seawater chilled to a bone-crushing minus twelve degrees Celsius.",
     "How the barred owl (*Strix varia*) modifies its facial feather structure to create a sound-trapping parabolic dish that hears mice beneath deep snow.",
     "How the microscopic protozoan Ichthyophthirius multifiliis burrows beneath fish skin to feed on living cells, triggering fatal whole-body infections known as white spot disease.",
@@ -89,9 +88,10 @@
     "The Archerfish Optical Physics: How this fish computes water refraction to shoot down airborne insects",
     "The Archerfish Optical Physics: How this fish computes water refraction to shoot down airborne insects",
     "The Archerfish Optical Physics: How this fish computes water refraction to shoot down airborne insects",
+    "The Archerfish Optical Physics: How this fish computes water refraction to shoot down airborne insects",
     "The Archerfish Optical Physics: How this fish computes water refraction to shoot down airborne insects"
   ],
-  "subcluster_idx": 1,
+  "subcluster_idx": 2,
   "fallback_idx": 17,
-  "call_count": 416
+  "call_count": 417
 }
