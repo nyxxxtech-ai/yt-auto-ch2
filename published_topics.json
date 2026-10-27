@@ -1,6 +1,5 @@
 {
   "topics": [
-    "How the microscopic amoeba *Naegleria fowleri* exploits the human olfactory nerve to bypass the blood-brain barrier and rapidly consume brain tissue.",
     "How the abyssal helmet jellyfish (*Periphylla periphylla*) manufactures a rigid, highly toxic biochemical protein armor that withstands freezing temperatures and immense oceanic weight.",
     "How the rough-skinned newt (*Taricha granulosa*) produces enough tetrodotoxin in its skin to instantly kill dozens of adult humans without even biting them.",
     "How the Antarctic psychrophilic bacterium Psychromonas ingrahamii maintains fluid cellular membranes and actively divides in seawater chilled to a bone-crushing minus twelve degrees Celsius.",
@@ -89,9 +88,10 @@
     "The Archerfish Optical Physics: How this fish computes water refraction to shoot down airborne insects",
     "The Archerfish Optical Physics: How this fish computes water refraction to shoot down airborne insects",
     "The Archerfish Optical Physics: How this fish computes water refraction to shoot down airborne insects",
+    "The Archerfish Optical Physics: How this fish computes water refraction to shoot down airborne insects",
     "The Archerfish Optical Physics: How this fish computes water refraction to shoot down airborne insects"
   ],
-  "subcluster_idx": 4,
+  "subcluster_idx": 0,
   "fallback_idx": 17,
-  "call_count": 414
+  "call_count": 415
 }
