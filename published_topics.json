@@ -1,6 +1,5 @@
 {
   "topics": [
-    "How the Antarctic marine nematode *Panagrolaimus detritophagus* survives over 46,000 years locked in frozen permafrost before waking up with a fully intact metabolism.",
     "How the male argonaut octopus detaches its entire reproductive arm, which swims independently to hunt down a female in the open ocean.",
     "How the microscopic amoeba *Naegleria fowleri* exploits the human olfactory nerve to bypass the blood-brain barrier and rapidly consume brain tissue.",
     "How the abyssal helmet jellyfish (*Periphylla periphylla*) manufactures a rigid, highly toxic biochemical protein armor that withstands freezing temperatures and immense oceanic weight.",
@@ -89,9 +88,10 @@
     "The Chironex Box Jellyfish: The microscopic nematocyst harpoons injecting cardiotoxic venom in 700 nanoseconds",
     "The Archerfish Optical Physics: How this fish computes water refraction to shoot down airborne insects",
     "The Archerfish Optical Physics: How this fish computes water refraction to shoot down airborne insects",
+    "The Archerfish Optical Physics: How this fish computes water refraction to shoot down airborne insects",
     "The Archerfish Optical Physics: How this fish computes water refraction to shoot down airborne insects"
   ],
-  "subcluster_idx": 2,
+  "subcluster_idx": 3,
   "fallback_idx": 17,
-  "call_count": 412
+  "call_count": 413
 }
