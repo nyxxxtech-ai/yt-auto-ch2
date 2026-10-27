@@ -1,6 +1,5 @@
 {
   "topics": [
-    "The *Phoracantha* longhorn beetle's biochemical defense: A sophisticated, pressurized chemical weapon that sprays a concentrated, volatile solvent capable of dissolving insect exoskeletons on contact.",
     "How the Antarctic marine nematode *Panagrolaimus detritophagus* survives over 46,000 years locked in frozen permafrost before waking up with a fully intact metabolism.",
     "How the male argonaut octopus detaches its entire reproductive arm, which swims independently to hunt down a female in the open ocean.",
     "How the microscopic amoeba *Naegleria fowleri* exploits the human olfactory nerve to bypass the blood-brain barrier and rapidly consume brain tissue.",
@@ -89,9 +88,10 @@
     "The Chironex Box Jellyfish: The microscopic nematocyst harpoons injecting cardiotoxic venom in 700 nanoseconds",
     "The Chironex Box Jellyfish: The microscopic nematocyst harpoons injecting cardiotoxic venom in 700 nanoseconds",
     "The Archerfish Optical Physics: How this fish computes water refraction to shoot down airborne insects",
+    "The Archerfish Optical Physics: How this fish computes water refraction to shoot down airborne insects",
     "The Archerfish Optical Physics: How this fish computes water refraction to shoot down airborne insects"
   ],
-  "subcluster_idx": 1,
+  "subcluster_idx": 2,
   "fallback_idx": 17,
-  "call_count": 411
+  "call_count": 412
 }
