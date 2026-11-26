@@ -167,9 +167,6 @@ def main():
         print(f"[Phase 4] Using channel niche priority: '{channel_niche}' (parallel 3x worker pool)")
 
         def _fetch_segment_broll(idx, seg):
-            if time.time() - pipeline_start_time > 35 * 60:
-                print(f"[Phase 4] Total pipeline runtime reached 35m. Enabling fast fallback for segment {idx}.")
-                os.environ["FAST_BROLL_FALLBACK"] = "1"
             dur = tts_durations[idx] if tts_durations else 6.0
             seg_query = (
                 seg.get("broll_query")
@@ -196,11 +193,20 @@ def main():
                 used_urls.update(snapshot_used)
             return idx, bpath
 
-        with ThreadPoolExecutor(max_workers=min(3, len(script["segments"]))) as executor:
-            futures = [executor.submit(_fetch_segment_broll, i, seg) for i, seg in enumerate(script["segments"])]
-            for fut in futures:
-                idx, bpath = fut.result()
+        if args.format == "short":
+            print(f"[Phase 4] Sequential B-roll fetching for Shorts (strictly prevents duplicate clips across segments)")
+            for i, seg in enumerate(script["segments"]):
+                if time.time() - pipeline_start_time > 35 * 60:
+                    print(f"[Phase 4] Total pipeline runtime reached 35m. Enabling fast fallback to guarantee video assembly finishes within budget.")
+                    os.environ["FAST_BROLL_FALLBACK"] = "1"
+                idx, bpath = _fetch_segment_broll(i, seg)
                 broll_files[idx] = bpath
+        else:
+            with ThreadPoolExecutor(max_workers=min(3, len(script["segments"]))) as executor:
+                futures = [executor.submit(_fetch_segment_broll, i, seg) for i, seg in enumerate(script["segments"])]
+                for fut in futures:
+                    idx, bpath = fut.result()
+                    broll_files[idx] = bpath
             
         print("[Phase 5] Generating captions with word-level timing...")
         # Pass args.format to customize resolution/style
@@ -353,7 +359,9 @@ def main():
                 
                 # Delete existing failed broll files to ensure a fresh clip is sourced
                 for f_old in [
-                    f"output/broll_{idx}.mp4", f"output/broll_{idx}.jpg", f"output/broll_{idx}_normalized.mp4",
+                    f"output/broll_{idx}.mp4", f"output/broll_{idx}_b.mp4",
+                    f"output/broll_{idx}_a_norm.mp4", f"output/broll_{idx}_b_norm.mp4",
+                    f"output/broll_{idx}.jpg", f"output/broll_{idx}_normalized.mp4",
                     f"output/broll_{idx}_credit.json", f"output/broll_{idx}_winner.json", f"output/broll_{idx}_temp.mp4"
                 ]:
                     if os.path.exists(f_old):
@@ -561,6 +569,8 @@ def main():
                         shutil.rmtree(path)
                 except Exception as e:
                     print(f"Warning: Could not remove temporary file {f}: {e}")
+        import gc
+        gc.collect()
 
         print(f"\n✅ Generation complete. Video: {final_video}")
         print("Artifact ready. Trigger the Publish workflow in GitHub mobile app to upload.")
