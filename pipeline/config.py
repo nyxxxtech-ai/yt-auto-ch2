@@ -103,11 +103,11 @@ CHANNEL_BOUNDARY = {
     "name": "Channel 2: Nature & Extreme Biology",
     "niche_description": "Deep sea abyssal creatures, lethal animal venoms and biochemical weapons, extremophile organisms and radical cryptobiosis, bizarre evolutionary adaptations, and microscopic biological parasites.",
     "allowed_subclusters": [
-        "deep sea abyssal fauna and extreme pressure adaptations",
-        "lethal biological venoms, neurotoxins, and biochemical defenses",
-        "extremophiles, cryptobiosis, and radical cellular survival",
-        "bizarre evolutionary adaptations and physiological marvels",
-        "parasites, biological mind-control, and microscopic predators"
+        "ocean giants and deep sea creatures caught on camera: anglerfish, giant squid, octopus camouflage, whales and sharks",
+        "predator weapons in slow motion: mantis shrimp strikes, chameleon tongues, archerfish, raptors and pit vipers",
+        "insect and small-creature superpowers in macro: bombardier beetles, army ants, jumping spiders, bees and dragonflies",
+        "extreme survivors on film: tardigrades, wood frogs that freeze solid, camels, emperor penguins and desert animals",
+        "camouflage, mimicry and venom in action: cuttlefish, leaf insects, cone snails, box jellyfish and poison dart frogs"
     ],
     "strict_negative_constraints": [
         "NO space exploration, astrophysics, cosmology, telescopes, galaxies, stars, planets, or dark energy.",
